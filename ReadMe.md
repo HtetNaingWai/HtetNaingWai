@@ -1,77 +1,119 @@
-<h1 align="center">Hello! I'm Htet Naing Wai   </h1>
-<h3 align="center">A passionate  Full-Stack Developer from Myanmar.</h3>
+# 👋 Hi, I'm CHARM
 
-***
+### Full-Stack Developer | Computer Science Graduate
 
-<p align="left">
-  I’m an active and passionate junior developer who loves learning, building, and improving every day.
-  I enjoy turning ideas into real projects and constantly exploring new technologies.
+I'm a Computer Science graduate passionate about building modern web applications, exploring new technologies, and solving real-world problems through software development.
 
- - ✉️ Connect with me :  htetnaingwei@gmail.com 
+- 🎓 BSc (Hons) Computer Science — University of Wolverhampton (2026)
+- 💻 Interested in Full-Stack Development and Software Engineering
+- 🌱 Currently exploring modern web technologies and AI tools
+- 🚀 Building practical projects and continuously improving my skills
+- 📍 Based in Mandalay, Myanmar
 
-***
+---
 
-🔥 Currently Learning
+## 🛠️ Tech Stack
 
- - 📚 Learning modern web development (HTML, CSS, JavaScript, PHP, React, MySQL)
+### Languages
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 
- - 💻 Building real-world projects to improve my coding skills
+### Frontend Development
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
- - 🌱 Growing as a full-stack developer step by step
+### Backend & Database
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
- - 🧠 Practicing Git & GitHub workflow (branches, PRs, merging, collaboration)
+### Tools & Platforms
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
- - 🚨 Network Security fundamentals
+---
 
- - 🔐 Cryptography concepts & secure communication
-</p>
+## 🚀 Featured Projects
 
- ***
+### 🩸 Blood Donation Management System
 
-### 🎨 Front End : 
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" alt="html5"/> </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noreferrer">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white" alt="css3"/> </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="javascript"/></a>
-  <a href="https://getbootstrap.com/" target="_blank" rel="noreferrer">
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white" alt="bootstrap"/>
-</a>
-<a href="https://tailwindcss.com/" target="_blank" rel="noreferrer">
-  <img src="https://img.shields.io/badge/TailwindCSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white" alt="tailwindcss"/> </a>
-<a href="https://reactjs.org/" target="_blank" rel="noreferrer">
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black" alt="react"/> </a>
+A web-based Blood Donation Management System designed to improve blood donation coordination and management.
 
+- Donor and Hospital registration
+- Blood donation records management
+- Donor information management
+- Built with modern web technologies
 
-### 🛠️ Backend :
-  <a href="https://www.php.net/" target="_blank" rel="noreferrer">
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white" alt="php"/> </a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" alt="mysql"/> </a>
-  <a href="https://nodejs.org/" target="_blank" rel="noreferrer">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white" alt="nodejs"/> </a>
- 
-### 🔨 Tools :
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"> 
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git"/>
-</a>
-<a href="https://github.com/" target="_blank" rel="noreferrer"> 
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-<a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"> 
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white" alt="VS Code"/>
-</a>
-<a href="https://www.figma.com/" target="_blank" rel="noreferrer"> 
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white" alt="Figma"/>
-</a>
+🔗 [View Repository](https://github.com/HtetNaingWai/Blood_Donation_Management_System)
 
-***
+### 🔎 Lost and Found Management System
 
-### 📊 My GitHub Stats
+A web application that helps people report, discover, and recover lost items through a centralized platform.
 
+- User and Admin roles
+- Lost and Found item management
+- Report submission and management
+- Built with React and Laravel
+
+🔗 [View Repository](https://github.com/HtetNaingWai/Lost-and-Found-Management-System)
+
+---
+
+## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=HtetNaingWai&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api?username=HtetNaingWai&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HtetNaingWai&layout=compact&hide_border=true&theme=transparent" height="165" alt="Top Languages" />
 </p>
 
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=HtetNaingWai&theme=transparent&hide_border=true" width="65%" alt="GitHub Streak" />
+</p>
 
+---
 
+## 🎓 Education
+
+**BSc (Hons) Computer Science**
+
+University of Wolverhampton  
+2026
+
+---
+
+## 📈 Contribution Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=HtetNaingWai&theme=github-compact&hide_border=true&area=true" width="100%" alt="Contribution Graph" />
+</p>
+
+---
+
+## 📫 Connect With Me
+
+<p align="left">
+  <a href="https://github.com/HtetNaingWai">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="mailto:htetnaingwei@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="YOUR_LINKEDIN_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>Building, Learning, and Growing — One Commit at a Time.</i>
+</p>
+
+<p align="center">
+  ⭐ Feel free to explore my repositories and connect with me!
+</p>
