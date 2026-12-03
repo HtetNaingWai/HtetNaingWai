@@ -105,15 +105,9 @@ A centralized platform that helps people report, discover, and recover lost item
   alt="GitHub contribution streak"
 />
 
-<br /><br />
-
-<img
-  src="https://github-readme-activity-graph.vercel.app/graph?username=HtetNaingWai&theme=tokyo-night&hide_border=true&area=true"
-  alt="GitHub contribution activity graph"
-  width="100%"
-/>
-
 </div>
+
+See my contribution calendar on [my GitHub profile](https://github.com/HtetNaingWai#contribution-activity).
 
 <br />
 
