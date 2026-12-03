@@ -1,119 +1,142 @@
-# 👋 Hi, I'm CHARM
+<div align="center">
 
-### Full-Stack Developer | Computer Science Graduate
+# Hey, I'm CHARM 👋
 
-I'm a Computer Science graduate passionate about building modern web applications, exploring new technologies, and solving real-world problems through software development.
+### Full-Stack Developer · Computer Science Graduate
 
-- 🎓 BSc (Hons) Computer Science — University of Wolverhampton (2026)
-- 💻 Interested in Full-Stack Development and Software Engineering
-- 🌱 Currently exploring modern web technologies and AI tools
-- 🚀 Building practical projects and continuously improving my skills
-- 📍 Based in Mandalay, Myanmar
+I enjoy turning ideas into useful digital experiences —  
+one line of code at a time.
 
----
+📍 Mandalay, Myanmar &nbsp; · &nbsp; 🎓 University of Wolverhampton
 
-## 🛠️ Tech Stack
+[![Email](https://img.shields.io/badge/LET'S_TALK-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:htetnaingwei@gmail.com)
+[![GitHub](https://img.shields.io/badge/EXPLORE_MY_WORK-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HtetNaingWai)
 
-### Languages
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+</div>
 
-### Frontend Development
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+<br />
 
-### Backend & Database
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+## ✨ A little about me
 
-### Tools & Platforms
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+```javascript
+const charm = {
+  location: "Mandalay, Myanmar",
+  education: "BSc (Hons) Computer Science · 2026",
+  interests: ["Full-Stack Development", "Software Engineering", "AI Tools"],
+  currentlyExploring: "Modern web technologies",
+  mindset: "Build. Learn. Improve. Repeat."
+};
+```
 
----
+I'm a Computer Science graduate who enjoys building practical web applications, exploring new technologies, and solving real-world problems through software.
 
-## 🚀 Featured Projects
+<br />
+
+## 🧰 My toolbox
+
+**Languages**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-1a1b27?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-1a1b27?style=for-the-badge&logo=typescript&logoColor=3178C6)
+![PHP](https://img.shields.io/badge/PHP-1a1b27?style=for-the-badge&logo=php&logoColor=8993BE)
+
+**Frontend**
+
+![React](https://img.shields.io/badge/React-1a1b27?style=for-the-badge&logo=react&logoColor=61DAFB)
+![HTML5](https://img.shields.io/badge/HTML5-1a1b27?style=for-the-badge&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-1a1b27?style=for-the-badge&logo=css3&logoColor=1572B6)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-1a1b27?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-1a1b27?style=for-the-badge&logo=bootstrap&logoColor=7952B3)
+
+**Backend & database**
+
+![Node.js](https://img.shields.io/badge/Node.js-1a1b27?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E)
+![Laravel](https://img.shields.io/badge/Laravel-1a1b27?style=for-the-badge&logo=laravel&logoColor=FF2D20)
+![MySQL](https://img.shields.io/badge/MySQL-1a1b27?style=for-the-badge&logo=mysql&logoColor=4479A1)
+
+**Tools**
+
+![Git](https://img.shields.io/badge/Git-1a1b27?style=for-the-badge&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-1a1b27?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-1a1b27?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC)
+
+<br />
+
+## 🚀 Featured projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### 🩸 Blood Donation Management System
 
-A web-based Blood Donation Management System designed to improve blood donation coordination and management.
+A web application designed to make blood donation coordination and management easier.
 
-- Donor and Hospital registration
-- Blood donation records management
-- Donor information management
-- Built with modern web technologies
+- Donor and hospital registration
+- Donation records and donor information management
 
-🔗 [View Repository](https://github.com/HtetNaingWai/Blood_Donation_Management_System)
+[**Explore the repository ↗**](https://github.com/HtetNaingWai/Blood_Donation_Management_System)
+
+</td>
+<td width="50%" valign="top">
 
 ### 🔎 Lost and Found Management System
 
-A web application that helps people report, discover, and recover lost items through a centralized platform.
+A centralized platform that helps people report, discover, and recover lost items.
 
-- User and Admin roles
-- Lost and Found item management
-- Report submission and management
+- User and admin roles
+- Item and report management
 - Built with React and Laravel
 
-🔗 [View Repository](https://github.com/HtetNaingWai/Lost-and-Found-Management-System)
+[**Explore the repository ↗**](https://github.com/HtetNaingWai/Lost-and-Found-Management-System)
 
----
+</td>
+</tr>
+</table>
 
-## 📊 GitHub Statistics
+<br />
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=HtetNaingWai&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HtetNaingWai&layout=compact&hide_border=true&theme=transparent" height="165" alt="Top Languages" />
-</p>
+## 📈 GitHub activity
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=HtetNaingWai&theme=transparent&hide_border=true" width="65%" alt="GitHub Streak" />
-</p>
+<div align="center">
 
----
+<img
+  src="https://streak-stats.demolab.com?user=HtetNaingWai&theme=tokyonight&hide_border=true"
+  alt="GitHub contribution streak"
+/>
+
+<br /><br />
+
+<img
+  src="https://github-readme-activity-graph.vercel.app/graph?username=HtetNaingWai&theme=tokyo-night&hide_border=true&area=true"
+  alt="GitHub contribution activity graph"
+  width="100%"
+/>
+
+</div>
+
+<br />
 
 ## 🎓 Education
 
-**BSc (Hons) Computer Science**
+**BSc (Hons) Computer Science**  
+University of Wolverhampton · 2026
 
-University of Wolverhampton  
-2026
+<br />
 
----
+## 🤝 Let's connect
 
-## 📈 Contribution Graph
+Have an idea, a project, or just want to say hello? I'd love to connect.
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=HtetNaingWai&theme=github-compact&hide_border=true&area=true" width="100%" alt="Contribution Graph" />
-</p>
+[![Email](https://img.shields.io/badge/Email-1a1b27?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:htetnaingwei@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-1a1b27?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HtetNaingWai)
 
----
+<br />
 
-## 📫 Connect With Me
+<div align="center">
 
-<p align="left">
-  <a href="https://github.com/HtetNaingWai">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="mailto:htetnaingwei@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="YOUR_LINKEDIN_URL">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-</p>
+**Build with curiosity. Grow with every commit.** ✨
 
----
+Thanks for stopping by!
 
-<p align="center">
-  <i>Building, Learning, and Growing — One Commit at a Time.</i>
-</p>
-
-<p align="center">
-  ⭐ Feel free to explore my repositories and connect with me!
-</p>
+</div>
