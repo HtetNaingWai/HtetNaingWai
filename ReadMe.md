@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hey, I'm CHARM 👋
+# Hey, I'm Htet Naing Wai 👋
 
 ### Full-Stack Developer · Computer Science Graduate
 
